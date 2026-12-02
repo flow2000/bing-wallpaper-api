@@ -1,8 +1,18 @@
 {
   "code": 200,
   "msg": "操作成功",
-  "total": 1679,
+  "total": 1680,
   "data": [
+    {
+      "id": 1680,
+      "title": "Morgendämmerung über Valletta",
+      "url": "https://bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1920x1080.jpg",
+      "datetime": "2026-12-02",
+      "copyright": "Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Valletta%2c+Malta&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+      "hsh": "fb942fddb1fd198ef13af24c836cf663",
+      "created_time": "2026-12-02"
+    },
     {
       "id": 1679,
       "title": "Kaiserliches Reich",
